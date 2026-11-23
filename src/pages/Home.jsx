@@ -54,7 +54,7 @@ const Home = () => {
               FECHA:
             </h4>
             <span className="text-2xl tv:text-3xl">
-              8-11-2026
+              22-11-2026
             </span>
           </div>
 
@@ -102,15 +102,15 @@ const Home = () => {
         ">
 
             <div className="font-bold text-lg tv:text-3xl">
-              BOLÍVAR
+              THE STRONGEST
             </div>
 
             <div className="text-2xl tv:text-5xl font-bold text-black">
-              1-0
+              4-0
             </div>
 
             <div className="font-bold text-lg tv:text-3xl">
-              THE STRONGEST
+              BLOOMING
             </div>
 
           </div>
@@ -144,7 +144,7 @@ const Home = () => {
               FECHA:
             </h4>
             <span className="text-2xl tv:text-3xl">
-              22-11-2026
+              29-11-2026
             </span>
           </div>
 
@@ -153,7 +153,7 @@ const Home = () => {
               CIUDAD:
             </h4>
             <span className="text-2xl tv:text-3xl">
-              LA PAZ
+              COCHABAMBA
             </span>
           </div>
 
@@ -162,7 +162,7 @@ const Home = () => {
               ESTADIO:
             </h4>
             <span className="text-2xl tv:text-3xl">
-              HERNANDO SILES
+              FÉLIX CAPRILES
             </span>
           </div>
 
@@ -192,7 +192,7 @@ const Home = () => {
         ">
 
             <div className="font-bold text-lg tv:text-3xl">
-              THE STRONGEST
+              AURORA
             </div>
 
             <div className="text-2xl tv:text-5xl font-bold text-white">
@@ -200,7 +200,7 @@ const Home = () => {
             </div>
 
             <div className="font-bold text-lg tv:text-3xl">
-              BLOOMING
+              THE STRONGEST
             </div>
 
           </div>

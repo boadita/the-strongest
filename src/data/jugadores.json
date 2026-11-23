@@ -9,7 +9,7 @@
     "altura": 1.84,
     "peso": 73.0,
     "numero": "1",
-    "partidosJugados": 34,
+    "partidosJugados": 35,
     "goles": 0,
     "trayectoria": [
       {
@@ -209,7 +209,7 @@
     "altura": 1.85,
     "peso": 75.0,
     "numero": "4",
-    "partidosJugados": 39,
+    "partidosJugados": 40,
     "goles": 6,
     "trayectoria": [
       {
@@ -264,8 +264,8 @@
     "altura": 1.86,
     "peso": 79.0,
     "numero": "5",
-    "partidosJugados": 25,
-    "goles": 1,
+    "partidosJugados": 26,
+    "goles": 2,
     "trayectoria": [
       {
         "club": "Petrolero de Yacuiba",
@@ -364,7 +364,7 @@
     "altura": 1.72,
     "peso": 65.0,
     "numero": "21",
-    "partidosJugados": 39,
+    "partidosJugados": 40,
     "goles": 3,
     "trayectoria": [
       {
@@ -424,7 +424,7 @@
     "altura": 1.85,
     "peso": 80.0,
     "numero": "29",
-    "partidosJugados": 11,
+    "partidosJugados": 12,
     "goles": 0,
     "trayectoria": [
       {
@@ -444,7 +444,7 @@
     "altura": 1.71,
     "peso": 62.0,
     "numero": "22",
-    "partidosJugados": 39,
+    "partidosJugados": 40,
     "goles": 1,
     "trayectoria": [
       {
@@ -644,8 +644,8 @@
     "altura": 1.75,
     "peso": 65.0,
     "numero": "30",
-    "partidosJugados": 41,
-    "goles": 13,
+    "partidosJugados": 42,
+    "goles": 14,
     "trayectoria": [
       {
         "club": "Bolívar",
@@ -734,7 +734,7 @@
     "altura": null,
     "peso": null,
     "numero": "37",
-    "partidosJugados": 4,
+    "partidosJugados": 5,
     "goles": 0,
     "trayectoria": [
       {
@@ -754,7 +754,7 @@
     "altura": 1.83,
     "peso": 77.0,
     "numero": "16",
-    "partidosJugados": 22,
+    "partidosJugados": 23,
     "goles": 1,
     "trayectoria": [
       {
@@ -794,7 +794,7 @@
     "altura": 1.65,
     "peso": 72.0,
     "numero": "8",
-    "partidosJugados": 31,
+    "partidosJugados": 32,
     "goles": 3,
     "trayectoria": [
       {
@@ -889,7 +889,7 @@
     "altura": 1.81,
     "peso": 71.0,
     "numero": "10",
-    "partidosJugados": 39,
+    "partidosJugados": 40,
     "goles": 1,
     "trayectoria": [
       {
@@ -1009,7 +1009,7 @@
     "altura": null,
     "peso": null,
     "numero": "40",
-    "partidosJugados": 6,
+    "partidosJugados": 7,
     "goles": 2,
     "trayectoria": [
       {
@@ -1069,7 +1069,7 @@
     "altura": 1.75,
     "peso": 68.0,
     "numero": "28",
-    "partidosJugados": 37,
+    "partidosJugados": 38,
     "goles": 8,
     "trayectoria": [
       {
@@ -1314,7 +1314,7 @@
     "altura": 1.78,
     "peso": null,
     "numero": "9",
-    "partidosJugados": 39,
+    "partidosJugados": 40,
     "goles": 6,
     "trayectoria": [
       {
@@ -1379,8 +1379,8 @@
     "altura": 1.78,
     "peso": null,
     "numero": "17",
-    "partidosJugados": 36,
-    "goles": 10,
+    "partidosJugados": 37,
+    "goles": 11,
     "trayectoria": [
       {
         "club": "Deportivo Pasto (Colombia)",
@@ -1544,8 +1544,8 @@
     "altura": 1.85,
     "peso": 77,
     "numero": "99",
-    "partidosJugados": 15,
-    "goles": 1,
+    "partidosJugados": 16,
+    "goles": 2,
     "trayectoria": [
       {
         "club": "Botafogo (Brasil)",

@@ -41590,5 +41590,17 @@
     "TORNEO":"FBF",
     "TIPO":"NACIONAL",
     "MODALIDAD":"OFICIAL"
+  },
+  {
+    "Id":3467,
+    "FECHA":"2026-11-22",
+    "EQUIPO":"THE STRONGEST",
+    "RESULTADO":"5-0",
+    "EQUIPO2":"BLOOMING",
+    "ESTADIO":"HERNANDO SILES",
+    "CIUDAD":"LA PAZ",
+    "TORNEO":"FBF",
+    "TIPO":"NACIONAL",
+    "MODALIDAD":"OFICIAL"
   }
 ]
